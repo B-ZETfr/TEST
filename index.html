@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendrier Office 365 - Xeneon Edge</title>
+
+  <style>
+    :root {
+      --bg: rgba(0, 0, 0, 0.6); /* fond semi-transparent */
+      --text: #f2f6ff;
+      --accent: #b6ff3b;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Calendrier ICS intégré -->
+  <iframe 
+    src="https://embed.styledcalendar.com/#v=1&ics=https://outlook.live.com/owa/calendar/2b0bd9b3-4439-444b-ae8b-bd31b44d9198/66afee34-58ce-4d16-ab91-02ff5b0e67d1/cid-99BDCCE1FF11A651/calendar.ics&lang=fr&weekStart=1" 
+    scrolling="no"
+    loading="lazy">
+  </iframe>
+
+  <script async type="module" src="https://embed.styledcalendar.com/assets/parent-window.js"></script>
+
+</body>
+</html>
